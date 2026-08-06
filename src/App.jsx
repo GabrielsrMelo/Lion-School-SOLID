@@ -1,3 +1,11 @@
+// Define todas as rotas do projeto de front 
+
+
+
+
+
+
+
 import { createSignal } from 'solid-js'
 import solidLogo from './assets/solid.svg'
 import viteLogo from './assets/vite.svg'
