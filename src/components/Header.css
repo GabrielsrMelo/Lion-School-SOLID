@@ -1,0 +1,61 @@
+.header {
+  background: rgba(51, 71, 176, 1);
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 20px;
+}
+
+.header-marca {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.header-logo {
+  height: 34px;
+  width: auto;
+}
+
+.header-nome {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.15;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.header-acao {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: none;
+  border: none;
+  color: #ffffff;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  padding: 4px;
+  opacity: 0.95;
+  transition: opacity 0.2s;
+}
+
+.header-acao:hover {
+  opacity: 1;
+}
+
+.header-acao-icone {
+  height: 16px;
+  width: 16px;
+  flex-shrink: 0;
+  /* icon-sair.svg vem escuro/colorido por padrão — força branco pra
+     combinar com o fundo azul. Remova se o seu SVG já for branco. */
+  filter: brightness(0) invert(1);
+}
+
+@media (max-width: 720px) {
+  .header-acao-texto {
+    display: none;
+  }
+}

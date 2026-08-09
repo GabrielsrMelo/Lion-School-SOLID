@@ -1,0 +1,95 @@
+.footer {
+  background: rgba(51, 71, 176, 1);
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 18px 24px;
+  font-size: 13px;
+}
+
+.footer-contato {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.footer-contato span {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  opacity: 0.9;
+}
+
+.footer-contato img,
+.footer-social img,
+.header-acao-icone {
+  /* Ícones vêm escuros/coloridos por padrão — força branco pra combinar
+     com o fundo azul do header/footer. Remova se seus SVGs já forem
+     brancos. */
+  filter: brightness(0) invert(1);
+}
+
+.footer-contato img {
+  height: 14px;
+  width: 14px;
+  flex-shrink: 0;
+}
+
+.footer-copyright {
+  margin: 0;
+  opacity: 0.85;
+}
+
+.footer-social {
+  display: flex;
+  gap: 10px;
+}
+
+.footer-social img {
+  height: 16px;
+  width: 16px;
+  flex-shrink: 0;
+}
+
+.footer-social a {
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  border: 1.5px solid rgba(255, 255, 255, 0.85);
+  opacity: 0.9;
+  transition: opacity 0.2s, background 0.2s;
+}
+
+.footer-social a:hover {
+  opacity: 1;
+  background: rgba(255, 255, 255, 0.12);
+}
+
+@media (max-width: 720px) {
+  .footer {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .footer-contato {
+    order: 1;
+    align-items: center;
+    gap: 6px;
+  }
+
+  .footer-social {
+    order: 2;
+    justify-content: center;
+  }
+
+  .footer-copyright {
+    order: 3;
+  }
+}
